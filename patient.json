@@ -1,0 +1,178 @@
+[
+  {
+    "ayushmanId": "AY123456789",
+    "name": "Riddhima Agrawal",
+    "age": 25,
+    "gender": "Female",
+    "diseases": ["Diabetes"],
+    "medicines": ["Metformin"]
+  },
+  {
+    "ayushmanId": "AY987654321",
+    "name": "Amit Sharma",
+    "age": 30,
+    "gender": "Male",
+    "diseases": ["Hypertension"],
+    "medicines": ["Amlodipine"]
+  },
+  {
+    "ayushmanId": "AY111111111",
+    "name": "Neha Kapoor",
+    "age": 28,
+    "gender": "Female",
+    "diseases": ["Asthma"],
+    "medicines": ["Salbutamol"]
+  },
+  {
+    "ayushmanId": "AY111111112",
+    "name": "Rahul Verma",
+    "age": 35,
+    "gender": "Male",
+    "diseases": ["Diabetes"],
+    "medicines": ["Insulin"]
+  },
+  {
+    "ayushmanId": "AY111111113",
+    "name": "Priya Singh",
+    "age": 40,
+    "gender": "Female",
+    "diseases": ["Hypertension", "Cholesterol"],
+    "medicines": ["Amlodipine", "Atorvastatin"]
+  },
+  {
+    "ayushmanId": "AY111111114",
+    "name": "Vikram Patel",
+    "age": 32,
+    "gender": "Male",
+    "diseases": ["Migraine"],
+    "medicines": ["Sumatriptan"]
+  },
+  {
+    "ayushmanId": "AY111111115",
+    "name": "Anjali Mehra",
+    "age": 27,
+    "gender": "Female",
+    "diseases": ["Anemia"],
+    "medicines": ["Iron Supplements"]
+  },
+  {
+    "ayushmanId": "AY111111116",
+    "name": "Sandeep Jain",
+    "age": 45,
+    "gender": "Male",
+    "diseases": ["Hypertension"],
+    "medicines": ["Losartan"]
+  },
+  {
+    "ayushmanId": "AY111111117",
+    "name": "Rashmi Chauhan",
+    "age": 38,
+    "gender": "Female",
+    "diseases": ["Thyroid"],
+    "medicines": ["Levothyroxine"]
+  },
+  {
+    "ayushmanId": "AY111111118",
+    "name": "Karan Malhotra",
+    "age": 50,
+    "gender": "Male",
+    "diseases": ["Diabetes", "Hypertension"],
+    "medicines": ["Metformin", "Amlodipine"]
+  },
+  {
+    "ayushmanId": "AY111111119",
+    "name": "Neelam Sharma",
+    "age": 33,
+    "gender": "Female",
+    "diseases": ["Asthma"],
+    "medicines": ["Budesonide"]
+  },
+  {
+    "ayushmanId": "AY111111120",
+    "name": "Rohit Gupta",
+    "age": 29,
+    "gender": "Male",
+    "diseases": ["Migraine"],
+    "medicines": ["Rizatriptan"]
+  },
+  {
+    "ayushmanId": "AY111111121",
+    "name": "Sunita Rao",
+    "age": 42,
+    "gender": "Female",
+    "diseases": ["Diabetes"],
+    "medicines": ["Glimepiride"]
+  },
+  {
+    "ayushmanId": "AY111111122",
+    "name": "Manoj Desai",
+    "age": 36,
+    "gender": "Male",
+    "diseases": ["Hypertension"],
+    "medicines": ["Hydrochlorothiazide"]
+  },
+  {
+    "ayushmanId": "AY111111123",
+    "name": "Pooja Nair",
+    "age": 31,
+    "gender": "Female",
+    "diseases": ["Anemia"],
+    "medicines": ["Folic Acid"]
+  },
+  {
+    "ayushmanId": "AY111111124",
+    "name": "Ajay Kumar",
+    "age": 47,
+    "gender": "Male",
+    "diseases": ["Diabetes", "Cholesterol"],
+    "medicines": ["Insulin", "Atorvastatin"]
+  },
+  {
+    "ayushmanId": "AY111111125",
+    "name": "Deepika Singh",
+    "age": 26,
+    "gender": "Female",
+    "diseases": ["Thyroid"],
+    "medicines": ["Levothyroxine"]
+  },
+  {
+    "ayushmanId": "AY111111126",
+    "name": "Vivek Reddy",
+    "age": 39,
+    "gender": "Male",
+    "diseases": ["Hypertension"],
+    "medicines": ["Atenolol"]
+  },
+  {
+    "ayushmanId": "AY111111127",
+    "name": "Shreya Joshi",
+    "age": 34,
+    "gender": "Female",
+    "diseases": ["Asthma"],
+    "medicines": ["Salbutamol"]
+  },
+  {
+    "ayushmanId": "AY111111128",
+    "name": "Rakesh Bansal",
+    "age": 41,
+    "gender": "Male",
+    "diseases": ["Diabetes"],
+    "medicines": ["Metformin"]
+  },
+  {
+    "ayushmanId": "AY111111129",
+    "name": "Meena Iyer",
+    "age": 37,
+    "gender": "Female",
+    "diseases": ["Hypertension"],
+    "medicines": ["Amlodipine"]
+  },
+  {
+    "ayushmanId": "AY111111130",
+    "name": "Aakash Verma",
+    "age": 28,
+    "gender": "Male",
+    "diseases": ["Migraine"],
+    "medicines": ["Sumatriptan"]
+  }
+]

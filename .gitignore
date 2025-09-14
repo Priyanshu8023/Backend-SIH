@@ -1,0 +1,7 @@
+# Node / Backend project
+node_modules/
+.env
+*.log
+.DS_Store
+.vscode/
+__pycache__/
